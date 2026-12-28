@@ -4,7 +4,9 @@
 
 ### DataAzapiClientConfig <a name="DataAzapiClientConfig" id="@cdktn/provider-azapi.dataAzapiClientConfig.DataAzapiClientConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config azapi_client_config}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config | azapi_client_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.dataAzapiClientConfig.DataAzapiClientConfig.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#timeouts DataAzapiClientConfig#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#timeouts | DataAzapiClientConfig#timeouts}
 
 ---
 
@@ -504,7 +506,7 @@ The construct id used in the generated config for the DataAzapiClientConfig to i
 
 The id of the existing DataAzapiClientConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -868,7 +870,7 @@ public DataAzapiClientConfigTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#timeouts DataAzapiClientConfig#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#timeouts | DataAzapiClientConfig#timeouts}
 
 ---
 
@@ -902,13 +904,15 @@ public java.lang.String getRead();
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#read DataAzapiClientConfig#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/client_config#read | DataAzapiClientConfig#read}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzapiClientConfigTimeoutsOutputReference <a name="DataAzapiClientConfigTimeoutsOutputReference" id="@cdktn/provider-azapi.dataAzapiClientConfig.DataAzapiClientConfigTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.dataAzapiClientConfig.DataAzapiClientConfigTimeoutsOutputReference.Initializer"></a>
 

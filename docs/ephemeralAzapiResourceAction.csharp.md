@@ -4,7 +4,9 @@
 
 ### EphemeralAzapiResourceAction <a name="EphemeralAzapiResourceAction" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceAction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action azapi_resource_action}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformEphemeralResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action | azapi_resource_action}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceAction.Initializer"></a>
 
@@ -1022,7 +1024,7 @@ public string ResourceId { get; set; }
 
 The ID of an existing Azure source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#resource_id EphemeralAzapiResourceAction#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#resource_id | EphemeralAzapiResourceAction#resource_id}
 
 ---
 
@@ -1038,7 +1040,7 @@ In a format like `<resource-type>@<api-version>`.
 
 `<resource-type>` is the Azure resource type, for example, `Microsoft.Storage/storageAccounts`. `<api-version>` is version of the API used to manage this azure resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#type EphemeralAzapiResourceAction#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#type | EphemeralAzapiResourceAction#type}
 
 ---
 
@@ -1054,7 +1056,7 @@ The name of the resource action.
 
 It's also possible to make HTTP requests towards the resource ID if leave this field empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#action EphemeralAzapiResourceAction#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#action | EphemeralAzapiResourceAction#action}
 
 ---
 
@@ -1068,7 +1070,7 @@ public System.Collections.Generic.IDictionary<string, object> Body { get; set; }
 
 A dynamic attribute that contains the request body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#body EphemeralAzapiResourceAction#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#body | EphemeralAzapiResourceAction#body}
 
 ---
 
@@ -1082,7 +1084,7 @@ public System.Collections.Generic.IDictionary<string, string> Headers { get; set
 
 A map of headers to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#headers EphemeralAzapiResourceAction#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#headers | EphemeralAzapiResourceAction#headers}
 
 ---
 
@@ -1096,7 +1098,7 @@ public string[] Locks { get; set; }
 
 A list of ARM resource IDs which are used to avoid create/modify/delete azapi resources at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#locks EphemeralAzapiResourceAction#locks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#locks | EphemeralAzapiResourceAction#locks}
 
 ---
 
@@ -1110,7 +1112,7 @@ public string Method { get; set; }
 
 Specifies the HTTP method of the azure resource action. Defaults to `POST`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#method EphemeralAzapiResourceAction#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#method | EphemeralAzapiResourceAction#method}
 
 ---
 
@@ -1124,7 +1126,7 @@ public IResolvable|System.Collections.Generic.IDictionary<string, string[]> Quer
 
 A map of query parameters to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#query_parameters EphemeralAzapiResourceAction#query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#query_parameters | EphemeralAzapiResourceAction#query_parameters}
 
 ---
 
@@ -1163,7 +1165,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#response_export_values EphemeralAzapiResourceAction#response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#response_export_values | EphemeralAzapiResourceAction#response_export_values}
 
 ---
 
@@ -1177,7 +1179,7 @@ public EphemeralAzapiResourceActionRetry Retry { get; set; }
 
 The retry object supports the following attributes:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#retry EphemeralAzapiResourceAction#retry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#retry | EphemeralAzapiResourceAction#retry}
 
 ---
 
@@ -1193,7 +1195,7 @@ A dynamic attribute that contains the write-only properties of the request body.
 
 This will be merge-patched to the body to construct the actual request body. If a property is defined in both `body` and `sensitive_body`, the `sensitive_body` value takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#sensitive_body EphemeralAzapiResourceAction#sensitive_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#sensitive_body | EphemeralAzapiResourceAction#sensitive_body}
 
 ---
 
@@ -1207,7 +1209,7 @@ public EphemeralAzapiResourceActionTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#timeouts EphemeralAzapiResourceAction#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#timeouts | EphemeralAzapiResourceAction#timeouts}
 
 ---
 
@@ -1251,7 +1253,7 @@ A list of regular expressions to match against error messages.
 
 If any of the regular expressions match, the request will be retried.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#error_message_regex EphemeralAzapiResourceAction#error_message_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#error_message_regex | EphemeralAzapiResourceAction#error_message_regex}
 
 ---
 
@@ -1265,7 +1267,7 @@ public double IntervalSeconds { get; set; }
 
 The base number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#interval_seconds EphemeralAzapiResourceAction#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#interval_seconds | EphemeralAzapiResourceAction#interval_seconds}
 
 ---
 
@@ -1279,7 +1281,7 @@ public double MaxIntervalSeconds { get; set; }
 
 The maximum number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#max_interval_seconds EphemeralAzapiResourceAction#max_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#max_interval_seconds | EphemeralAzapiResourceAction#max_interval_seconds}
 
 ---
 
@@ -1293,7 +1295,7 @@ public double Multiplier { get; set; }
 
 The multiplier to apply to the interval between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#multiplier EphemeralAzapiResourceAction#multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#multiplier | EphemeralAzapiResourceAction#multiplier}
 
 ---
 
@@ -1309,7 +1311,7 @@ The randomization factor to apply to the interval between retries.
 
 The formula for the randomized interval is: `RetryInterval * (random value in range [1 - RandomizationFactor, 1 + RandomizationFactor])`. Therefore set to zero `0.0` for no randomization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#randomization_factor EphemeralAzapiResourceAction#randomization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#randomization_factor | EphemeralAzapiResourceAction#randomization_factor}
 
 ---
 
@@ -1343,13 +1345,15 @@ public string Open { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#open EphemeralAzapiResourceAction#open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/ephemeral-resources/resource_action#open | EphemeralAzapiResourceAction#open}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EphemeralAzapiResourceActionRetryOutputReference <a name="EphemeralAzapiResourceActionRetryOutputReference" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceActionRetryOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceActionRetryOutputReference.Initializer"></a>
 
@@ -1737,6 +1741,8 @@ public IResolvable|EphemeralAzapiResourceActionRetry InternalValue { get; }
 
 
 ### EphemeralAzapiResourceActionTimeoutsOutputReference <a name="EphemeralAzapiResourceActionTimeoutsOutputReference" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceActionTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.ephemeralAzapiResourceAction.EphemeralAzapiResourceActionTimeoutsOutputReference.Initializer"></a>
 
