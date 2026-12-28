@@ -4,7 +4,9 @@
 
 ### DataAzapiResourceList <a name="DataAzapiResourceList" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list azapi_resource_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list | azapi_resource_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceList.Initializer"></a>
 
@@ -130,7 +132,7 @@ For child level resources, the `parent_id` should be the ID of its parent resour
 
 For type `Microsoft.Resources/resourceGroups`, the `parent_id` could be omitted, it defaults to subscription ID specified in provider or the default subscription (You could check the default subscription by azure cli command: `az account show`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#parent_id DataAzapiResourceList#parent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#parent_id | DataAzapiResourceList#parent_id}
 
 ---
 
@@ -142,7 +144,7 @@ In a format like `<resource-type>@<api-version>`.
 
 `<resource-type>` is the Azure resource type, for example, `Microsoft.Storage/storageAccounts`. `<api-version>` is version of the API used to manage this azure resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#type DataAzapiResourceList#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#type | DataAzapiResourceList#type}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A map of headers to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#headers DataAzapiResourceList#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#headers | DataAzapiResourceList#headers}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A map of query parameters to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#query_parameters DataAzapiResourceList#query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#query_parameters | DataAzapiResourceList#query_parameters}
 
 ---
 
@@ -216,7 +218,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#response_export_values DataAzapiResourceList#response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#response_export_values | DataAzapiResourceList#response_export_values}
 
 ---
 
@@ -226,7 +228,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The retry object supports the following attributes:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#retry DataAzapiResourceList#retry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#retry | DataAzapiResourceList#retry}
 
 ---
 
@@ -236,7 +238,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#timeouts DataAzapiResourceList#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#timeouts | DataAzapiResourceList#timeouts}
 
 ---
 
@@ -571,7 +573,7 @@ A list of regular expressions to match against error messages.
 
 If any of the regular expressions match, the request will be retried.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#error_message_regex DataAzapiResourceList#error_message_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#error_message_regex | DataAzapiResourceList#error_message_regex}
 
 ---
 
@@ -581,7 +583,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The base number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#interval_seconds DataAzapiResourceList#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#interval_seconds | DataAzapiResourceList#interval_seconds}
 
 ---
 
@@ -591,7 +593,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The maximum number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#max_interval_seconds DataAzapiResourceList#max_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#max_interval_seconds | DataAzapiResourceList#max_interval_seconds}
 
 ---
 
@@ -601,7 +603,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The multiplier to apply to the interval between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#multiplier DataAzapiResourceList#multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#multiplier | DataAzapiResourceList#multiplier}
 
 ---
 
@@ -613,7 +615,7 @@ The randomization factor to apply to the interval between retries.
 
 The formula for the randomized interval is: `RetryInterval * (random value in range [1 - RandomizationFactor, 1 + RandomizationFactor])`. Therefore set to zero `0.0` for no randomization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#randomization_factor DataAzapiResourceList#randomization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#randomization_factor | DataAzapiResourceList#randomization_factor}
 
 ---
 
@@ -631,7 +633,7 @@ def put_timeouts(
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#read DataAzapiResourceList#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#read | DataAzapiResourceList#read}
 
 ---
 
@@ -779,7 +781,7 @@ The construct id used in the generated config for the DataAzapiResourceList to i
 
 The id of the existing DataAzapiResourceList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1266,7 +1268,7 @@ For child level resources, the `parent_id` should be the ID of its parent resour
 
 For type `Microsoft.Resources/resourceGroups`, the `parent_id` could be omitted, it defaults to subscription ID specified in provider or the default subscription (You could check the default subscription by azure cli command: `az account show`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#parent_id DataAzapiResourceList#parent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#parent_id | DataAzapiResourceList#parent_id}
 
 ---
 
@@ -1282,7 +1284,7 @@ In a format like `<resource-type>@<api-version>`.
 
 `<resource-type>` is the Azure resource type, for example, `Microsoft.Storage/storageAccounts`. `<api-version>` is version of the API used to manage this azure resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#type DataAzapiResourceList#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#type | DataAzapiResourceList#type}
 
 ---
 
@@ -1296,7 +1298,7 @@ headers: typing.Mapping[str]
 
 A map of headers to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#headers DataAzapiResourceList#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#headers | DataAzapiResourceList#headers}
 
 ---
 
@@ -1310,7 +1312,7 @@ query_parameters: IResolvable | typing.Mapping[typing.List[str]]
 
 A map of query parameters to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#query_parameters DataAzapiResourceList#query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#query_parameters | DataAzapiResourceList#query_parameters}
 
 ---
 
@@ -1368,7 +1370,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#response_export_values DataAzapiResourceList#response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#response_export_values | DataAzapiResourceList#response_export_values}
 
 ---
 
@@ -1382,7 +1384,7 @@ retry: DataAzapiResourceListRetry
 
 The retry object supports the following attributes:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#retry DataAzapiResourceList#retry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#retry | DataAzapiResourceList#retry}
 
 ---
 
@@ -1396,7 +1398,7 @@ timeouts: DataAzapiResourceListTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#timeouts DataAzapiResourceList#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#timeouts | DataAzapiResourceList#timeouts}
 
 ---
 
@@ -1440,7 +1442,7 @@ A list of regular expressions to match against error messages.
 
 If any of the regular expressions match, the request will be retried.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#error_message_regex DataAzapiResourceList#error_message_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#error_message_regex | DataAzapiResourceList#error_message_regex}
 
 ---
 
@@ -1454,7 +1456,7 @@ interval_seconds: typing.Union[int, float]
 
 The base number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#interval_seconds DataAzapiResourceList#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#interval_seconds | DataAzapiResourceList#interval_seconds}
 
 ---
 
@@ -1468,7 +1470,7 @@ max_interval_seconds: typing.Union[int, float]
 
 The maximum number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#max_interval_seconds DataAzapiResourceList#max_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#max_interval_seconds | DataAzapiResourceList#max_interval_seconds}
 
 ---
 
@@ -1482,7 +1484,7 @@ multiplier: typing.Union[int, float]
 
 The multiplier to apply to the interval between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#multiplier DataAzapiResourceList#multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#multiplier | DataAzapiResourceList#multiplier}
 
 ---
 
@@ -1498,7 +1500,7 @@ The randomization factor to apply to the interval between retries.
 
 The formula for the randomized interval is: `RetryInterval * (random value in range [1 - RandomizationFactor, 1 + RandomizationFactor])`. Therefore set to zero `0.0` for no randomization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#randomization_factor DataAzapiResourceList#randomization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#randomization_factor | DataAzapiResourceList#randomization_factor}
 
 ---
 
@@ -1532,13 +1534,15 @@ read: str
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#read DataAzapiResourceList#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/data-sources/resource_list#read | DataAzapiResourceList#read}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzapiResourceListRetryOutputReference <a name="DataAzapiResourceListRetryOutputReference" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceListRetryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceListRetryOutputReference.Initializer"></a>
 
@@ -1951,6 +1955,8 @@ internal_value: IResolvable | DataAzapiResourceListRetry
 
 
 ### DataAzapiResourceListTimeoutsOutputReference <a name="DataAzapiResourceListTimeoutsOutputReference" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceListTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.dataAzapiResourceList.DataAzapiResourceListTimeoutsOutputReference.Initializer"></a>
 

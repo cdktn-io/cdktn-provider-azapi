@@ -4,7 +4,9 @@
 
 ### ResourceAction <a name="ResourceAction" id="@cdktn/provider-azapi.resourceAction.ResourceAction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action azapi_resource_action}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action | azapi_resource_action}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.resourceAction.ResourceAction.Initializer"></a>
 
@@ -136,7 +138,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of an existing Azure source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#resource_id ResourceAction#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#resource_id | ResourceAction#resource_id}
 
 ---
 
@@ -148,7 +150,7 @@ In a format like `<resource-type>@<api-version>`.
 
 `<resource-type>` is the Azure resource type, for example, `Microsoft.Storage/storageAccounts`. `<api-version>` is version of the API used to manage this azure resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#type ResourceAction#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#type | ResourceAction#type}
 
 ---
 
@@ -160,7 +162,7 @@ The name of the resource action.
 
 It's also possible to make HTTP requests towards the resource ID if leave this field empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#action ResourceAction#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#action | ResourceAction#action}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A dynamic attribute that contains the request body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#body ResourceAction#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#body | ResourceAction#body}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A map of headers to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#headers ResourceAction#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#headers | ResourceAction#headers}
 
 ---
 
@@ -192,7 +194,7 @@ If set to `true`, the resource action will ignore `Not Found` errors returned fr
 
 Default is `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#ignore_not_found ResourceAction#ignore_not_found}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#ignore_not_found | ResourceAction#ignore_not_found}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A list of ARM resource IDs which are used to avoid create/modify/delete azapi resources at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#locks ResourceAction#locks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#locks | ResourceAction#locks}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 Specifies the HTTP method of the azure resource action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#method ResourceAction#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#method | ResourceAction#method}
 
 ---
 
@@ -222,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A map of query parameters to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#query_parameters ResourceAction#query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#query_parameters | ResourceAction#query_parameters}
 
 ---
 
@@ -257,7 +259,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#response_export_values ResourceAction#response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#response_export_values | ResourceAction#response_export_values}
 
 ---
 
@@ -267,7 +269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The retry object supports the following attributes:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#retry ResourceAction#retry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#retry | ResourceAction#retry}
 
 ---
 
@@ -279,7 +281,7 @@ A dynamic attribute that contains the write-only properties of the request body.
 
 This will be merge-patched to the body to construct the actual request body. If a property is defined in both `body` and `sensitive_body`, the `sensitive_body` value takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body ResourceAction#sensitive_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body | ResourceAction#sensitive_body}
 
 ---
 
@@ -291,7 +293,7 @@ A map where the key is the path to the property in `sensitive_body` and the valu
 
 The key is a string in the format of `path.to.property[index].subproperty`, where `index` is the index of the item in an array. When the version is changed, the property will be included in the request body, otherwise it will be omitted from the request body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body_version ResourceAction#sensitive_body_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body_version | ResourceAction#sensitive_body_version}
 
 ---
 
@@ -326,7 +328,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_response_export_values ResourceAction#sensitive_response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_response_export_values | ResourceAction#sensitive_response_export_values}
 
 ---
 
@@ -336,7 +338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#timeouts ResourceAction#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#timeouts | ResourceAction#timeouts}
 
 ---
 
@@ -346,7 +348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 When to perform the action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#when ResourceAction#when}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#when | ResourceAction#when}
 
 ---
 
@@ -804,7 +806,7 @@ A list of regular expressions to match against error messages.
 
 If any of the regular expressions match, the request will be retried.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#error_message_regex ResourceAction#error_message_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#error_message_regex | ResourceAction#error_message_regex}
 
 ---
 
@@ -814,7 +816,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The base number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#interval_seconds ResourceAction#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#interval_seconds | ResourceAction#interval_seconds}
 
 ---
 
@@ -824,7 +826,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The maximum number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#max_interval_seconds ResourceAction#max_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#max_interval_seconds | ResourceAction#max_interval_seconds}
 
 ---
 
@@ -834,7 +836,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 The multiplier to apply to the interval between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#multiplier ResourceAction#multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#multiplier | ResourceAction#multiplier}
 
 ---
 
@@ -846,7 +848,7 @@ The randomization factor to apply to the interval between retries.
 
 The formula for the randomized interval is: `RetryInterval * (random value in range [1 - RandomizationFactor, 1 + RandomizationFactor])`. Therefore set to zero `0.0` for no randomization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#randomization_factor ResourceAction#randomization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#randomization_factor | ResourceAction#randomization_factor}
 
 ---
 
@@ -867,7 +869,7 @@ def put_timeouts(
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#create ResourceAction#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#create | ResourceAction#create}
 
 ---
 
@@ -877,7 +879,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#delete ResourceAction#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#delete | ResourceAction#delete}
 
 ---
 
@@ -887,7 +889,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Read operations occur during any refresh or planning operation when refresh is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#read ResourceAction#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#read | ResourceAction#read}
 
 ---
 
@@ -897,7 +899,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#update ResourceAction#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#update | ResourceAction#update}
 
 ---
 
@@ -1099,7 +1101,7 @@ The construct id used in the generated config for the ResourceAction to import.
 
 The id of the existing ResourceAction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1836,7 +1838,7 @@ resource_id: str
 
 The ID of an existing Azure source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#resource_id ResourceAction#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#resource_id | ResourceAction#resource_id}
 
 ---
 
@@ -1852,7 +1854,7 @@ In a format like `<resource-type>@<api-version>`.
 
 `<resource-type>` is the Azure resource type, for example, `Microsoft.Storage/storageAccounts`. `<api-version>` is version of the API used to manage this azure resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#type ResourceAction#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#type | ResourceAction#type}
 
 ---
 
@@ -1868,7 +1870,7 @@ The name of the resource action.
 
 It's also possible to make HTTP requests towards the resource ID if leave this field empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#action ResourceAction#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#action | ResourceAction#action}
 
 ---
 
@@ -1882,7 +1884,7 @@ body: typing.Mapping[typing.Any]
 
 A dynamic attribute that contains the request body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#body ResourceAction#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#body | ResourceAction#body}
 
 ---
 
@@ -1896,7 +1898,7 @@ headers: typing.Mapping[str]
 
 A map of headers to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#headers ResourceAction#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#headers | ResourceAction#headers}
 
 ---
 
@@ -1912,7 +1914,7 @@ If set to `true`, the resource action will ignore `Not Found` errors returned fr
 
 Default is `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#ignore_not_found ResourceAction#ignore_not_found}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#ignore_not_found | ResourceAction#ignore_not_found}
 
 ---
 
@@ -1926,7 +1928,7 @@ locks: typing.List[str]
 
 A list of ARM resource IDs which are used to avoid create/modify/delete azapi resources at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#locks ResourceAction#locks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#locks | ResourceAction#locks}
 
 ---
 
@@ -1940,7 +1942,7 @@ method: str
 
 Specifies the HTTP method of the azure resource action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#method ResourceAction#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#method | ResourceAction#method}
 
 ---
 
@@ -1954,7 +1956,7 @@ query_parameters: IResolvable | typing.Mapping[typing.List[str]]
 
 A map of query parameters to include in the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#query_parameters ResourceAction#query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#query_parameters | ResourceAction#query_parameters}
 
 ---
 
@@ -1993,7 +1995,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#response_export_values ResourceAction#response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#response_export_values | ResourceAction#response_export_values}
 
 ---
 
@@ -2007,7 +2009,7 @@ retry: ResourceActionRetry
 
 The retry object supports the following attributes:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#retry ResourceAction#retry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#retry | ResourceAction#retry}
 
 ---
 
@@ -2023,7 +2025,7 @@ A dynamic attribute that contains the write-only properties of the request body.
 
 This will be merge-patched to the body to construct the actual request body. If a property is defined in both `body` and `sensitive_body`, the `sensitive_body` value takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body ResourceAction#sensitive_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body | ResourceAction#sensitive_body}
 
 ---
 
@@ -2039,7 +2041,7 @@ A map where the key is the path to the property in `sensitive_body` and the valu
 
 The key is a string in the format of `path.to.property[index].subproperty`, where `index` is the index of the item in an array. When the version is changed, the property will be included in the request body, otherwise it will be omitted from the request body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body_version ResourceAction#sensitive_body_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_body_version | ResourceAction#sensitive_body_version}
 
 ---
 
@@ -2078,7 +2080,7 @@ The attribute can accept either a list or a map.
 
 To learn more about JMESPath, visit [JMESPath](https://jmespath.org/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_response_export_values ResourceAction#sensitive_response_export_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#sensitive_response_export_values | ResourceAction#sensitive_response_export_values}
 
 ---
 
@@ -2092,7 +2094,7 @@ timeouts: ResourceActionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#timeouts ResourceAction#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#timeouts | ResourceAction#timeouts}
 
 ---
 
@@ -2106,7 +2108,7 @@ when: str
 
 When to perform the action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#when ResourceAction#when}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#when | ResourceAction#when}
 
 ---
 
@@ -2150,7 +2152,7 @@ A list of regular expressions to match against error messages.
 
 If any of the regular expressions match, the request will be retried.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#error_message_regex ResourceAction#error_message_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#error_message_regex | ResourceAction#error_message_regex}
 
 ---
 
@@ -2164,7 +2166,7 @@ interval_seconds: typing.Union[int, float]
 
 The base number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#interval_seconds ResourceAction#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#interval_seconds | ResourceAction#interval_seconds}
 
 ---
 
@@ -2178,7 +2180,7 @@ max_interval_seconds: typing.Union[int, float]
 
 The maximum number of seconds to wait between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#max_interval_seconds ResourceAction#max_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#max_interval_seconds | ResourceAction#max_interval_seconds}
 
 ---
 
@@ -2192,7 +2194,7 @@ multiplier: typing.Union[int, float]
 
 The multiplier to apply to the interval between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#multiplier ResourceAction#multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#multiplier | ResourceAction#multiplier}
 
 ---
 
@@ -2208,7 +2210,7 @@ The randomization factor to apply to the interval between retries.
 
 The formula for the randomized interval is: `RetryInterval * (random value in range [1 - RandomizationFactor, 1 + RandomizationFactor])`. Therefore set to zero `0.0` for no randomization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#randomization_factor ResourceAction#randomization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#randomization_factor | ResourceAction#randomization_factor}
 
 ---
 
@@ -2248,7 +2250,7 @@ create: str
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#create ResourceAction#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#create | ResourceAction#create}
 
 ---
 
@@ -2262,7 +2264,7 @@ delete: str
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#delete ResourceAction#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#delete | ResourceAction#delete}
 
 ---
 
@@ -2276,7 +2278,7 @@ read: str
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Read operations occur during any refresh or planning operation when refresh is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#read ResourceAction#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#read | ResourceAction#read}
 
 ---
 
@@ -2290,13 +2292,15 @@ update: str
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#update ResourceAction#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/azure/azapi/2.14.0/docs/resources/resource_action#update | ResourceAction#update}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ResourceActionRetryOutputReference <a name="ResourceActionRetryOutputReference" id="@cdktn/provider-azapi.resourceAction.ResourceActionRetryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.resourceAction.ResourceActionRetryOutputReference.Initializer"></a>
 
@@ -2709,6 +2713,8 @@ internal_value: IResolvable | ResourceActionRetry
 
 
 ### ResourceActionTimeoutsOutputReference <a name="ResourceActionTimeoutsOutputReference" id="@cdktn/provider-azapi.resourceAction.ResourceActionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azapi.resourceAction.ResourceActionTimeoutsOutputReference.Initializer"></a>
 
